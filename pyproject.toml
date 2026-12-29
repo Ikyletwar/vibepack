@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibepack"
+version = "1.0.0"
+description = "Interactive codebase-to-prompt packer for vibe coding"
+requires-python = ">=3.8"
+dependencies = [
+    "rich",
+    "questionary",
+    "pathspec",
+    "pyperclip"
+]
+
+[project.scripts]
+vibepack = "vibepack:main"
