@@ -18,8 +18,8 @@
 Pastikan Anda sudah menginstal Python 3.11+ dan [`uv`](https://docs.astral.sh/uv/) (atau `pip`).
 
 ```bash
-# Clone repositori ini (ganti <USERNAME> dengan username GitHub Anda)
-git clone https://github.com/<USERNAME>/vibepack.git
+# Clone repositori ini
+git clone https://github.com/Ikyletwar/vibepack.git
 cd vibepack
 
 # Instal sebagai global CLI tool menggunakan uv
